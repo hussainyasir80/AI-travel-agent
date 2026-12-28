@@ -1,0 +1,10 @@
+# Python 3.12 is supported by the selected packages.
+# CrewAI's LiteLLM extra enables Gemini model routing.
+crewai[litellm]==1.15.56
+streamlit==1.69.0
+tavily-python==0.8.5
+folium==1.0.0
+streamlit-folium>=0.25.1,<1.0
+requests>=2.32,<3
+python-dotenv>=1.1,<2
+pydantic>=2.11,<3
