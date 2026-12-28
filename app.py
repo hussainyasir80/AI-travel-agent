@@ -1,6 +1,9 @@
 from __future__ import annotations
 
 import os
+key = os.getenv("GOOGLE_API_KEY") or os.getenv("GEMINI_API_KEY")
+print(f"Key exists: {bool(key)}, prefix: {key[:4] if key else 'NONE'}")
+
 import re
 import streamlit as st
 from dotenv import load_dotenv
